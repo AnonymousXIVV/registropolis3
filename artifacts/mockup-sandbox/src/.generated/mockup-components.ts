@@ -6,5 +6,8 @@ export const modules: ModuleMap = {
   "./components/mockups/buzzer-landing/WarmEditorial.tsx": () => import("../components/mockups/buzzer-landing/WarmEditorial.tsx"),
   "./components/mockups/messages/VariantA.tsx": () => import("../components/mockups/messages/VariantA.tsx"),
   "./components/mockups/messages/VariantB.tsx": () => import("../components/mockups/messages/VariantB.tsx"),
-  "./components/mockups/messages/VariantC.tsx": () => import("../components/mockups/messages/VariantC.tsx")
+  "./components/mockups/messages/VariantC.tsx": () => import("../components/mockups/messages/VariantC.tsx"),
+  "./components/mockups/nav-concepts/BottomTabBar.tsx": () => import("../components/mockups/nav-concepts/BottomTabBar.tsx"),
+  "./components/mockups/nav-concepts/FloatingHub.tsx": () => import("../components/mockups/nav-concepts/FloatingHub.tsx"),
+  "./components/mockups/nav-concepts/TopCommandBar.tsx": () => import("../components/mockups/nav-concepts/TopCommandBar.tsx")
 };
