@@ -1,8 +1,8 @@
 import { db } from '@/services/databaseService';
 import { Collection, Document } from 'mongodb';
 
-// Use environment variables with Heroku-friendly fallbacks
-const uri = process.env.MONGODB_URI || process.env.DATABASE_URL || "mongodb+srv://vercel-admin-user:Siyananeni100@cluster0.j2s0g.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
+// Use environment variables - no hardcoded credentials
+const uri = process.env.MONGODB_URI || process.env.DATABASE_URL || '';
 const port = process.env.PORT || 5000;
 
 // Connection state tracking
